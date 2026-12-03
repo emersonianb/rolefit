@@ -1,0 +1,23 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.3cm]{geometry}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{11pt}
+\begin{document}
+{\LARGE\bfseries (((p.name|tex)))}\\
+(((p.get('email','')|tex))) \quad (((p.get('phone','')|tex)))\\
+(((p.get('links','')|tex)))
+\hrule
+(((a.company|tex)))\\
+\textbf{(((a.role|tex)))}
+((* set greetings={'English':['Dear Hiring Team,','Kind regards,'],'Portuguese':['Prezada equipe de recrutamento,','Atenciosamente,'],'French':['Madame, Monsieur,','Cordialement,'],'Spanish':['Estimado equipo de selección:','Atentamente,'],'German':['Sehr geehrtes Recruiting-Team,','Mit freundlichen Grüßen']}[language] *))
+(((greetings[0]|tex)))
+((* for paragraph in a.cover_letter *))
+(((paragraph|tex)))
+
+((* endfor *))
+(((greetings[1]|tex)))\\
+(((p.name|tex)))
+\end{document}

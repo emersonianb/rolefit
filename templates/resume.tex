@@ -1,0 +1,304 @@
+
+%-------------------------
+% Resume - Emerson Ian Bezerra de Sousa
+% RoleFit - Fixed Header
+% Target: (((a.company|tex))) - (((a.role|tex)))
+%-------------------------
+
+\documentclass[a4paper,10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+%---------- MARGINS ----------
+
+\addtolength{\oddsidemargin}{-0.45in}
+\addtolength{\evensidemargin}{-0.45in}
+\addtolength{\textwidth}{0.9in}
+\addtolength{\topmargin}{-0.45in}
+\addtolength{\textheight}{0.9in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+%---------- SECTION FORMATTING ----------
+
+\titleformat{\section}{
+  \vspace{-6pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%---------- CUSTOM COMMANDS ----------
+
+\newcommand{\resumeItem}[1]{
+  \item\small{{#1 \vspace{-2pt}}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \textbf{#1} \hfill #2 \\
+  \textit{\small #3} \hfill
+  \textit{\small #4}
+  \vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+  \item
+  \small #1 \hfill #2
+  \vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{
+  \begin{itemize}[leftmargin=0.15in, label={}]
+}
+
+\newcommand{\resumeSubHeadingListEnd}{
+  \end{itemize}\vspace{-4pt}
+}
+
+\newcommand{\resumeItemListStart}{
+  \begin{itemize}[leftmargin=0.2in,
+    topsep=3pt, itemsep=1pt]
+}
+
+\newcommand{\resumeItemListEnd}{
+  \end{itemize}\vspace{-5pt}
+}
+
+%-------------------------------------------
+\begin{document}
+
+%===========================================
+% FIXED HEADER
+% NEVER MODIFIED BY AI
+%===========================================
+
+\begin{center}
+
+    \textbf{\Huge \scshape
+    Emerson Ian Bezerra de Sousa} \\ \vspace{3pt}
+
+    \small
+
+    Coimbra, Portugal
+    $|$ Open to Relocation \\ \vspace{2pt}
+
+    \href{mailto:emersonianbezerra@gmail.com}
+    {emersonianbezerra@gmail.com}
+    $|$ +55 83 99968-4534 \\ \vspace{2pt}
+
+    \href{https://www.linkedin.com/in/emerson-sousa-054a951b0/}
+    {LinkedIn} $|$
+    \href{https://github.com/emersonianb}
+    {GitHub} $|$
+    \href{https://emersonsousa.onrender.com/}
+    {Portfolio}
+
+\end{center}
+
+%---------- PROFESSIONAL SUMMARY ----------
+
+\section{Professional Summary}
+
+\small{
+(((a.summary|tex)))
+}
+
+%---------- TECHNICAL SKILLS ----------
+
+\section{Technical Skills}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+
+\small{\item{
+
+((* set ns = namespace(used=[], lines=[]) *))
+
+((* for group, skills in p.get('skill_groups', {}).items() *))
+
+((* set chosen = skills|select('in', a.skills)|list *))
+
+((* if chosen *))
+((* set ns.lines = ns.lines + [(group, chosen)] *))
+((* set ns.used = ns.used + chosen *))
+((* endif *))
+
+((* endfor *))
+
+((* set remaining = a.skills|reject('in', ns.used)|list *))
+
+((* if remaining *))
+((* set ns.lines = ns.lines + [('Additional', remaining)] *))
+((* endif *))
+
+((* for group, skills in ns.lines *))
+
+\textbf{(((group|tex))):}
+(((skills|join(', ')|tex)))
+
+((* if not loop.last *))
+\\
+((* endif *))
+
+((* endfor *))
+
+}}
+
+\end{itemize}
+
+%---------- SELECTED PROJECTS ----------
+
+((* if a.projects *))
+
+\section{Selected Projects}
+
+\resumeSubHeadingListStart
+
+((* for project in a.projects *))
+
+\resumeProjectHeading
+{
+    \textbf{(((project.title|tex)))}
+
+    ((* if project.get('technologies') *))
+    $|$ \emph{(((project.technologies|join(', ')|tex)))}
+    ((* endif *))
+}
+{(((project.dates|tex)))}
+
+((* if project.bullets *))
+
+\resumeItemListStart
+
+((* for bullet in project.bullets *))
+
+\resumeItem{
+    (((bullet|tex)))
+}
+
+((* endfor *))
+
+\resumeItemListEnd
+
+((* endif *))
+
+((* endfor *))
+
+\resumeSubHeadingListEnd
+
+((* endif *))
+
+%---------- PROFESSIONAL EXPERIENCE ----------
+
+((* if a.experience *))
+
+\section{Professional Experience}
+
+\resumeSubHeadingListStart
+
+((* for experience in a.experience *))
+
+\resumeSubheading
+    {(((experience.title|tex)))}
+    {(((experience.dates|tex)))}
+    {(((experience.organization|tex)))}
+    {(((experience.get('location', '')|tex)))}
+
+((* if experience.bullets *))
+
+\resumeItemListStart
+
+((* for bullet in experience.bullets *))
+
+\resumeItem{
+    (((bullet|tex)))
+}
+
+((* endfor *))
+
+\resumeItemListEnd
+
+((* endif *))
+
+((* endfor *))
+
+\resumeSubHeadingListEnd
+
+((* endif *))
+
+%===========================================
+% FIXED EDUCATION
+%===========================================
+
+\section{Education}
+
+\resumeSubHeadingListStart
+
+\resumeSubheading
+    {Instituto Federal da Paraíba (IFPB)}
+    {Brazil}
+    {B.Sc. in Computer Engineering}
+    {Expected: Dec. 2026}
+
+\vspace{5pt}
+
+\resumeSubheading
+    {University of Coimbra}
+    {Portugal}
+    {International Academic Mobility --
+    Informatics Engineering}
+    {2024 -- 2026}
+
+\resumeItemListStart
+
+\resumeItem{
+    Relevant coursework: Human-Centered AI,
+    Security and Privacy, and Software Engineering.
+}
+
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%===========================================
+% FIXED LANGUAGES
+%===========================================
+
+\section{Languages}
+
+\begin{itemize}[leftmargin=0.15in, label={}]
+
+\small{\item{
+
+\textbf{Portuguese:} Native \\
+
+\textbf{English:} Advanced -- TOEIC
+Listening \& Reading: 925/990;
+Speaking: 170/200; Writing: 170/200 \\
+
+\textbf{French:} C1
+
+}}
+
+\end{itemize}
+
+\end{document}

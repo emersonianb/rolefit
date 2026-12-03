@@ -1,0 +1,313 @@
+{
+  "name": "Emerson Ian Bezerra de Sousa",
+  "email": "emersonianbezerra@gmail.com",
+  "phone": "+55 83 99968-4534",
+  "links": "https://www.linkedin.com/in/emerson-sousa-054a951b0/ | https://github.com/emersonianb | https://emersonsousa.onrender.com/",
+  "education": [
+    {
+      "id": "ifpb",
+      "title": "B.Sc. in Computer Engineering",
+      "organization": "Instituto Federal da Paraíba (IFPB)",
+      "dates": "Expected: Dec. 2026",
+      "facts": [
+        "Undergraduate Computer Engineering studies"
+      ],
+      "location": "Brazil"
+    },
+    {
+      "id": "uc",
+      "title": "International Academic Mobility -- Informatics Engineering",
+      "organization": "University of Coimbra",
+      "dates": "2024 -- 2026",
+      "facts": [
+        "International academic exchange in Portugal",
+        "Studied human-centered AI and software engineering"
+      ],
+      "location": "Portugal"
+    }
+  ],
+  "experience": [
+    {
+      "id": "tribunal",
+      "title": "Intern",
+      "organization": "Tribunal Regional do Ceará",
+      "dates": "",
+      "facts": [
+        "Internship experience at a regional court; add verified duties here"
+      ]
+    },
+    {
+      "id": "stefanini",
+      "title": "Planning Apprentice",
+      "organization": "NECXT -- Stefanini",
+      "dates": "Oct. 2023 -- Sep. 2024",
+      "facts": [
+        "Supported operational planning, reporting and process management in a technology services environment",
+        "Developed Microsoft Excel-based automation solutions to improve schedule organization and operational workflows"
+      ],
+      "location": "Brazil"
+    },
+    {
+      "id": "conedu",
+      "title": "Event IT Support",
+      "organization": "CONEDU EXPO",
+      "dates": "",
+      "facts": [
+        "Provided event IT support and cabling"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "comum",
+      "title": "COMUM -- Multi-Agent Generative AI Platform",
+      "organization": "Final degree project",
+      "dates": "2026",
+      "facts": [
+        "Built an AI tutoring platform for English learners using Python, Flask, LangChain, Groq and Supabase/PostgreSQL",
+        "Implemented multi-agent orchestration, RAG with pgvector and adaptive scaffolding",
+        "Conducted a survey with 89 respondents",
+        "Deployed using Render and Gunicorn"
+      ],
+      "technologies": [
+        "Python",
+        "LangChain",
+        "Flask",
+        "RAG"
+      ]
+    },
+    {
+      "id": "benchmark",
+      "title": "LLM Benchmark Platform",
+      "organization": "Academic project",
+      "dates": "2026",
+      "facts": [
+        "Built a Streamlit platform to evaluate LLMs for tutoring and intent interpretation",
+        "Compared response quality and latency across models"
+      ],
+      "technologies": [
+        "Python",
+        "Streamlit",
+        "Groq API"
+      ]
+    },
+    {
+      "id": "tele",
+      "title": "TeleRehabCP -- Rehabilitation Management Platform",
+      "organization": "University of Coimbra",
+      "dates": "2025–2026",
+      "facts": [
+        "Led a project team and communicated with the client",
+        "Developed Strapi backend for patients, doctors, plans and exercises"
+      ],
+      "technologies": [
+        "Team Leader",
+        "Strapi",
+        "APIs"
+      ]
+    },
+    {
+      "id": "portfolio",
+      "title": "Personal Portfolio",
+      "organization": "Personal project",
+      "dates": "2026",
+      "facts": [
+        "Built a portfolio with Next.js, React and TypeScript",
+        "Integrated a conversational assistant"
+      ]
+    },
+    {
+      "id": "smartstock",
+      "title": "SmartStock",
+      "organization": "Academic project",
+      "dates": "2026",
+      "facts": [
+        "Designed an RFID inventory management prototype using ESP32-C6 and a server dashboard"
+      ]
+    },
+    {
+      "id": "elas",
+      "title": "Elas no Mapa",
+      "organization": "Academic project",
+      "dates": "2026",
+      "facts": [
+        "Built a Leaflet-based interactive map of technology job opportunities for women using HTML, CSS, JavaScript and mock JSON data"
+      ]
+    },
+    {
+      "id": "breast",
+      "title": "Breast Cancer Coimbra Classification",
+      "organization": "Academic project",
+      "dates": "2025",
+      "facts": [
+        "Evaluated kNN, random forest and LDA classifiers using the UCI Coimbra dataset"
+      ]
+    },
+    {
+      "id": "psi",
+      "title": "Privacy-preserving Computation Labs",
+      "organization": "University of Coimbra",
+      "dates": "2025",
+      "facts": [
+        "Implemented private set intersection approaches and evaluated runtime",
+        "Experimented with homomorphic encryption using TenSEAL and Paillier"
+      ]
+    },
+    {
+      "id": "hate",
+      "title": "Hate Speech Analysis",
+      "organization": "Academic project",
+      "dates": "2024",
+      "technologies": [
+        "Python",
+        "NLP",
+        "Machine Learning",
+        "scikit-learn"
+      ],
+      "facts": [
+        "Developed a natural language processing project to detect and classify hate speech using supervised machine learning",
+        "Applied text processing, classification and model evaluation for automated content moderation"
+      ]
+    }
+  ],
+  "skills": [
+    "LLMs",
+    "LangChain",
+    "RAG",
+    "AI Agents",
+    "Multi-Agent Systems",
+    "Agent Orchestration",
+    "Prompt Engineering",
+    "Context Management",
+    "Embeddings",
+    "Semantic Search",
+    "ChromaDB",
+    "PostgreSQL",
+    "pgvector",
+    "Supabase",
+    "SQL",
+    "Python",
+    "Flask",
+    "REST APIs",
+    "JavaScript",
+    "C",
+    "C++",
+    "API Integration",
+    "Software Testing",
+    "TypeScript",
+    "Node.js",
+    "Hugging Face",
+    "scikit-learn",
+    "TensorFlow",
+    "Pandas",
+    "NLP",
+    "LLM Benchmarking",
+    "Model Evaluation",
+    "Latency Analysis",
+    "Groq API",
+    "Render",
+    "Gunicorn",
+    "Git",
+    "GitHub",
+    "Streamlit",
+    "React",
+    "Next.js",
+    "Human-Centered AI",
+    "Responsible AI Principles",
+    "Technical Leadership",
+    "Client Communication",
+    "Excel",
+    "Strapi",
+    "HTML",
+    "CSS",
+    "OpenGL",
+    "Leaflet"
+  ],
+  "languages": [
+    "Portuguese: Native",
+    "English: Advanced (TOEIC L&R: 925/990)",
+    "French: Intermediate"
+  ],
+  "notes": "Verify all details before applying. Do not infer work authorization outside Portugal. Add exact employment dates, duties and contact details.",
+  "location": "Brazil",
+  "relocation": "Open to Relocation",
+  "social_links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/emerson-sousa-054a951b0/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/emersonianb"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://emersonsousa.onrender.com/"
+    }
+  ],
+  "skill_groups": {
+    "Generative AI": [
+      "LLMs",
+      "LangChain",
+      "RAG",
+      "AI Agents",
+      "Multi-Agent Systems",
+      "Agent Orchestration",
+      "Prompt Engineering",
+      "Context Management"
+    ],
+    "Vector Search & Data": [
+      "Embeddings",
+      "Semantic Search",
+      "ChromaDB",
+      "PostgreSQL",
+      "pgvector",
+      "Supabase",
+      "SQL"
+    ],
+    "Programming & Backend": [
+      "Python",
+      "Flask",
+      "REST APIs",
+      "JavaScript",
+      "C",
+      "C++",
+      "API Integration",
+      "Software Testing",
+      "TypeScript",
+      "Node.js"
+    ],
+    "Machine Learning & Evaluation": [
+      "Hugging Face",
+      "scikit-learn",
+      "TensorFlow",
+      "Pandas",
+      "NLP",
+      "LLM Benchmarking",
+      "Model Evaluation",
+      "Latency Analysis"
+    ],
+    "Cloud & Development Tools": [
+      "Groq API",
+      "Render",
+      "Gunicorn",
+      "Git",
+      "GitHub",
+      "Streamlit",
+      "React",
+      "Next.js"
+    ],
+    "Additional": [
+      "Human-Centered AI",
+      "Responsible AI Principles",
+      "Technical Leadership",
+      "Client Communication",
+      "Excel",
+      "Strapi",
+      "HTML",
+      "CSS",
+      "OpenGL",
+      "Leaflet"
+    ]
+  }
+}
